@@ -1,14 +1,14 @@
 {
  "kaynak": "TCMB",
  "kurTuru": "Döviz Alış / Döviz Satış",
- "tarih": "2026-12-16",
- "guncellendi": "2026-12-16T21:24:53Z",
+ "tarih": "2026-12-17",
+ "guncellendi": "2026-12-17T18:04:26Z",
  "eur": {
-  "alis": 54.885,
-  "satis": 54.9839
+  "alis": 54.7647,
+  "satis": 54.8634
  },
  "usd": {
-  "alis": 51.1883,
-  "satis": 51.2805
+  "alis": 51.2131,
+  "satis": 51.3053
  }
 }
